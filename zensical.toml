@@ -130,6 +130,13 @@ pymdownx.tasklist = {
 pymdownx.tilde = {}
 zensical.extensions.macros = {}
 
+[project.plugins.social]
+cards_layout = "default"
+cards_layout_options = {
+    color = "#46a6ab",
+    background_color = "#ffffff"
+}
+
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
 link = "https://github.com/rolmip/rolmip"
