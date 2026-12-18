@@ -130,12 +130,19 @@ pymdownx.tasklist = {
 pymdownx.tilde = {}
 zensical.extensions.macros = {}
 
+[project.plugins.optimize]
+enabled = true
+optimize_jpg_quality = 90
+optimize_png = false
+
+
 [project.plugins.social]
 cards_layout = "default"
 cards_layout_options = {
     color = "#46a6ab",
     background_color = "#ffffff"
 }
+
 
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
